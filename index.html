@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sude Kanık | Portfolyo</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <section id="welcome" class="active">
+        <div class="glass-card fade-in">
+            <div class="avatar">SK</div>
+            <h1>Sude Kanık</h1>
+            <p>Bilgisayar Mühendisliği 1. Sınıf Öğrencisi</p>
+            <div class="nav-menu">
+                <button onclick="navigate('about')" class="btn">Hakkımda ✨</button>
+                <button onclick="navigate('contact')" class="btn">İletişim ✉️</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="glass-card slide-up">
+            <h2>Hakkımda</h2>
+            <p>Ben <strong>Sude Kanık</strong>, Bilgisayar Mühendisliği 1. sınıf öğrencisiyim.</p>
+            <p>Bu benim Bilgisayar Mühendisliğine giriş dersindeki proje ödevim için hazırladığım web sitesi </p>
+            <button onclick="navigate('welcome')" class="btn-back">← Geri Dön</button>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="glass-card slide-up">
+            <h2>İletişim Bilgilerim</h2>
+            <div class="contact-details">
+                <div class="item"><strong>📞 Telefon:</strong> 0541 570 67 16</div>
+                <div class="item"><strong>📧 E-posta:</strong> sudekaniks@gmail.com</div>
+                <div class="item"><strong>📍 Konum:</strong> Türkiye</div>
+            </div>
+            <button onclick="navigate('welcome')" class="btn-back">← Geri Dön</button>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    /* Tatlı pembe gradyan arka plan */
+    background: linear-gradient(135deg, #ffd1dc 0%, #ff85a2 100%);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+section {
+    display: none; /* Sayfalar başlangıçta gizli */
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+}
+
+section.active {
+    display: flex;
+}
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    padding: 3rem;
+    border-radius: 40px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 90%;
+    max-width: 500px;
+}
+
+.avatar {
+    width: 90px;
+    height: 90px;
+    background: #ff6b8e;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin: 0 auto 1.5rem;
+    box-shadow: 0 5px 15px rgba(255, 107, 142, 0.4);
+}
+
+h1 { color: #d63384; margin-bottom: 0.5rem; font-size: 2.2rem; }
+h2 { color: #d63384; margin-bottom: 1.5rem; }
+p { color: #555; line-height: 1.6; margin-bottom: 1rem; }
+
+.nav-menu {
+    display: flex;
+    gap: 15px;
+    margin-top: 2rem;
+    justify-content: center;
+}
+
+.btn {
+    background: #ff6b8e;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background: #f82c5f;
+    transform: scale(1.05);
+}
+
+.btn-back {
+    background: transparent;
+    border: 2px solid #ff6b8e;
+    color: #ff6b8e;
+    padding: 8px 20px;
+    border-radius: 15px;
+    margin-top: 2rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-back:hover {
+    background: #ff6b8e;
+    color: white;
+}
+
+.contact-details {
+    text-align: left;
+    background: rgba(255, 255, 255, 0.4);
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.item { margin: 10px 0; font-size: 1.05rem; }
+
+/* Animasyonlar */
+.fade-in { animation: fadeIn 0.8s ease-in; }
+.slide-up { animation: slideUp 0.6s ease-out; }
+
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes slideUp { from { transform: translateY(30px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }

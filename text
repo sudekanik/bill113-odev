@@ -1,0 +1,13 @@
+web-proje/
+│
+├── index.html        (Anasayfa)
+├── about.html        (Hakkımda)
+├── contact.html      (İletişim)
+│
+├── css/
+│   └── style.css
+│
+├── js/
+│   └── script.js
+│
+└── README.md
